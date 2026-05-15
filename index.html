@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Clock Converter | Minimalist Time Tracking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h1>World Clock Converter</h1>
+    </nav>
+
+    <main class="container">
+        <!-- Local Time Box -->
+        <div class="card" id="local-card">
+            <h2>Your Local Time</h2>
+            <div class="time-display" id="local-time">00:00:00</div>
+            <div class="details">
+                <span id="local-zone">Detecting...</span>
+                <span id="local-offset"></span>
+            </div>
+        </div>
+
+        <!-- Target Time Box -->
+        <div class="card" id="target-card">
+            <h2>Target Location</h2>
+            <div class="search-container">
+                <input type="text" id="city-search" placeholder="Search city or country (e.g. New York, Tokyo)..." autocomplete="off">
+                <div id="autocomplete-list" class="autocomplete-items"></div>
+            </div>
+            
+            <div class="time-display" id="target-time">--:--:--</div>
+            <div class="details">
+                <span id="target-zone">Select a city</span>
+                <span id="target-offset" class="offset-badge"></span>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
